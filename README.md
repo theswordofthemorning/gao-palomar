@@ -38,11 +38,25 @@ sense (`GaoLiteral.conjetura_gao_literal`). Names and comments are in
 Spanish; the companion paper explains each step in English and names the
 Lean theorem behind it.
 
-- Paper, version 1: <https://doi.org/10.5281/zenodo.23003524>. Version 2 is
-  under open review on Qeios.
+- Paper: <https://doi.org/10.5281/zenodo.23003524>.
 - Earlier archive of the same development (Lean v4.32.2, with the companion
   results on conjectures of Garner and Wu):
   <https://doi.org/10.5281/zenodo.23003500>.
+
+## Related repositories and records
+
+- [zootheorem](https://github.com/theswordofthemorning/zootheorem) is the
+  reference repository for this line of work. It contains:
+  - a copy of this repository with its history, in `palomar/gao-palomar/`;
+  - the Zenodo deposits with their sources and checks, in `zenodo/`;
+  - the records of the December 2026 recompilation of the Lean behind the
+    published papers, in `zenodo/verificacion_lean/`.
+- [conjeturadecollazpython](https://github.com/theswordofthemorning/conjeturadecollazpython)
+  is the research laboratory. It holds the full Lean v4.32.2 development,
+  including the results on Garner's and Wu's conjectures, and the notes
+  behind each paper.
+- All preprints are on Zenodo and listed under ORCID
+  [0009-0009-1418-2558](https://orcid.org/0009-0009-1418-2558).
 
 The formalization and the numerical checks were produced with extensive
 assistance from Anthropic's Claude models (see `formalization.yaml`). The
